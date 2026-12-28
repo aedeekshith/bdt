@@ -49,7 +49,7 @@ EOF
 
 open_eclipse() {
   if command -v eclipse >/dev/null 2>&1 && [ -n "${DISPLAY:-}" ]; then
-    nohup eclipse -data "$WORKSPACE" "$@" >/dev/null 2>&1 &
+    nohup eclipse -data "$WORKSPACE" --launcher.openFile "$@" >/dev/null 2>&1 &
     ok "Eclipse opened with pre-filled files in $WORKSPACE"
   else
     warn "Eclipse GUI unavailable here; project files saved in $WORKSPACE"
