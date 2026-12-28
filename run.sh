@@ -59,7 +59,7 @@ open_eclipse() {
 run_exp1() {
   log "Exp 1: Temperature Analysis (Hadoop MapReduce)"
   detect_hadoop_jars
-  local p="temperature_analysis" d="$WORKSPACE/$p" w="$BASE_DIR/exp1"
+  local p="temperature_analysis"; local d="$WORKSPACE/$p" w="$BASE_DIR/exp1"
   mkdir -p "$w"
   write_eclipse_meta "$p" "$HADOOP_COMMON_JAR" "$HADOOP_MR_JAR"
 
@@ -146,7 +146,7 @@ JAVA
 run_exp2() {
   log "Exp 2: Sales Analysis (Hadoop MapReduce)"
   detect_hadoop_jars
-  local p="sales_analysis" d="$WORKSPACE/$p" w="$BASE_DIR/exp2"
+  local p="sales_analysis"; local d="$WORKSPACE/$p" w="$BASE_DIR/exp2"
   mkdir -p "$w"
   write_eclipse_meta "$p" "$HADOOP_COMMON_JAR" "$HADOOP_MR_JAR"
 
@@ -328,7 +328,7 @@ run_exp7() {
 run_exp8() {
   log "Exp 8: Spark Employee Analysis (Java)"
   detect_spark_jars
-  local p="EmployeeAnalysis" d="$WORKSPACE/$p"
+  local p="EmployeeAnalysis"; local d="$WORKSPACE/$p"
   write_eclipse_meta "$p" "$SPARK_JAR"
 
   cat > "$HOME/employee.csv" <<'DATA'
